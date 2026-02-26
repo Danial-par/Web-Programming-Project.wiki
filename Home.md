@@ -517,6 +517,7 @@ class UserSerializer(serializers.ModelSerializer):
 - **تست فرم**: اعتبارسنجی و ارسال فرم
 
 **مثال تست:**
+<div dir="rtl">
 ```typescript
 test('اعتبارسنجی فرم ورود', async () => {
   render(<LoginPage />);
@@ -527,7 +528,7 @@ test('اعتبارسنجی فرم ورود', async () => {
   expect(screen.getByText('شناسه الزامی است')).toBeInTheDocument();
 });
 ```
-
+<\div>
 ### تست بک‌اند
 
 **چارچوب تست**: Django TestCase + Factory Boy
